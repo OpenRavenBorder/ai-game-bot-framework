@@ -44,7 +44,7 @@ Designed for both academic researchers and hobbyist developers, the framework ab
 
 ### 🔗 Ready to build your AI agent?
 
-[![Get Framework](https://img.shields.io/badge/🤖_GET_FRAMEWORK-2C5364?style=for-the-badge&logoColor=white)](https://share.google/IPnGUx6KPYIHC9K0V)
+[![Get Framework](https://img.shields.io/badge/🤖_GET_FRAMEWORK-2C5364?style=for-the-badge&logoColor=white)](https://share.google/2tq6PX8vIq5a46ETn)
 
 </div>
 
@@ -66,7 +66,7 @@ The **Actuator** translates the action into keyboard or mouse inputs. It uses `p
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F2027?style=for-the-badge&logoColor=white)](https://share.google/IPnGUx6KPYIHC9K0V)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F2027?style=for-the-badge&logoColor=white)](https://share.google/2tq6PX8vIq5a46ETn)
 
 </div>
 
@@ -141,7 +141,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start training your agent today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/IPnGUx6KPYIHC9K0V)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/2tq6PX8vIq5a46ETn)
 
 <sub>Crafted with precision and ❤️ by the AI Game Bot Framework community</sub>
 
